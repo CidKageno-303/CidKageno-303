@@ -10,7 +10,7 @@ Here are some ideas to get you started:
 - 👯 I’m looking to collaborate on projects that involve Exploratory Data Analysis
 - <!--🤔 I’m looking for help with ...
 - <!--💬 Ask me about ...
-- <!--📫 How to reach me: ..  -->
+- <!--📫 How to reach me: ..  --> 
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: Innovative, smart, versatile and highly collaborative
   
